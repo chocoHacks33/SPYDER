@@ -1,0 +1,7 @@
+{
+  "name": "VisionToCode",
+  "description": "An AI-powered tool that analyzes demo videos and automatically recreates them into functional React + Tailwind components.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
